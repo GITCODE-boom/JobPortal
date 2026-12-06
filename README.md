@@ -2,6 +2,10 @@
 
 **PBL Capstone · Web Designing (DCSE0152) · Team B12 · Month 3**
 
+**🌐 Live website:** https://gitcode-boom.github.io/JobPortal/
+**📦 Repository:** https://github.com/GITCODE-boom/JobPortal
+**🚀 Deployed:** 06/12/2026 · GitHub Pages (main branch, root folder) · Tested on Chrome, Edge and mobile browser
+
 A responsive, multi-page **Job Portal** static website where job seekers can browse and apply for jobs and employers can post vacancies. Built with **HTML5, CSS and JavaScript only** — no database or server needed. Supports **UN SDG 8 — Decent Work and Economic Growth**.
 
 ## 📄 Sitemap
@@ -92,7 +96,7 @@ Validation rules (report Table 4): full name required · email format · passwor
 2. Use **relative paths** only (`css/style.css`, `js/jobs.js`, `images/g1.jpg`).
 3. Push all files to the **main** branch of a GitHub repository.
 4. Repository → **Settings → Pages** → Source: **Deploy from a branch** → Branch: **main** / **root**.
-5. Wait a minute — GitHub prints the live URL (e.g. `https://<user>.github.io/<repo>/`).
+5. Wait a minute — GitHub prints the live URL. **Ours:** https://gitcode-boom.github.io/JobPortal/
 6. Open the link in Chrome, Edge and a mobile browser to confirm.
 
 > **Case-sensitivity note:** the server treats `Style.css` and `style.css` as different files. Always match file-name casing exactly, and double-check image paths — these were the two issues found during the original deployment.
