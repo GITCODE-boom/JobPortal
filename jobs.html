@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jobs | JobPortal — Browse All Vacancies</title>
+  <meta name="description" content="Browse, search and filter job listings — Full Time, Part Time and Internship vacancies with a job listing table.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%237c3aed'/><text x='50' y='70' font-size='56' fill='white' text-anchor='middle' font-family='Arial' font-weight='bold'>J</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <svg class="brand-icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#7c3aed" d="M10 2h4a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3V4a2 2 0 0 1 2-2zm4 4V4h-4v2h4z"/></svg>
+        Job<span>Portal</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Main menu">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="jobs.html">Jobs <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="jobs.html">All Jobs</a></li>
+              <li><a href="job-details.html?id=1">Job Details</a></li>
+              <li><a href="jobs.html">Saved Jobs (<span class="saved-count">0</span>)</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="companies.html">Companies <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="companies.html">All Companies</a></li>
+              <li><a href="companies.html#partners">Top Hiring Partners</a></li>
+            </ul>
+          </li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li class="has-dropdown">
+            <a href="login.html">Login / Register <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="login.html">Login / Register</a></li>
+              <li><a href="post-job.html">Post a Job</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>All Jobs</h1>
+        <div class="breadcrumb"><a href="index.html">Home</a> / Jobs</div>
+
+      <p>Search by title, skill or company and filter by job type. Save the jobs you like — the count stays even after a refresh.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="form-card" style="margin-bottom:1.6rem;">
+        <div class="form-row">
+          <div class="form-group" style="flex:2 1 260px;">
+            <label for="jobSearch">Search jobs</label>
+            <input type="search" id="jobSearch" placeholder="Type a title, skill or company… e.g. “data”">
+          </div>
+          <div class="form-group" style="flex:1 1 180px;">
+            <label for="jobType">Job type filter</label>
+            <select id="jobType">
+              <option value="all">All Types</option>
+              <option value="Full Time">Full Time</option>
+              <option value="Part Time">Part Time</option>
+              <option value="Internship">Internship</option>
+            </select>
+          </div>
+          <div class="form-group" style="flex:0 0 auto; display:flex; align-items:flex-end;">
+            <button class="btn btn-outline" type="button" id="clearFilters">Clear</button>
+          </div>
+        </div>
+        <p class="mb-0 muted" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
+          <span id="resultCount">—</span>
+          <span>Saved jobs: <b class="saved-count">0</b> ★</span>
+        </p>
+      </div>
+
+      <div class="grid grid-3" id="jobCards"><!-- dynamic job cards (jobs.js) --></div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Quick comparison</span>
+        <h2>Job listing table</h2>
+        <p>The same vacancies in a compact table — title, company, location, job type, salary and an Apply link.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <caption>Table: All vacancies currently on the portal</caption>
+          <thead>
+            <tr>
+              <th>Job Title</th><th>Company</th><th>Location</th>
+              <th>Job Type</th><th>Salary</th><th>Apply</th>
+            </tr>
+          </thead>
+          <tbody id="jobTableBody"><!-- rows built by jobs.js --></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== Footer ===== -->
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html">
+            <svg class="brand-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#7c3aed" d="M10 2h4a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3V4a2 2 0 0 1 2-2zm4 4V4h-4v2h4z"/></svg>
+            Job<span>Portal</span>
+          </a>
+          <p>A clean, lightweight portal that simplifies job search and recruitment for students, fresh graduates and small employers.</p>
+          <span class="sdg-badge">SDG 8 · Decent Work</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="companies.html">Companies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Users</h4>
+          <ul>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="login.html">Login / Register</a></li>
+            <li><a href="post-job.html">Post a Job</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>NIET Campus, Greater Noida, UP</li>
+            <li><a href="mailto:help@jobportal.in">help@jobportal.in</a></li>
+            <li><a href="tel:+919000012345">+91 90000 12345</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> JobPortal · Web Designing (DCSE0152) Capstone · Team B12</span>
+        <span>Tested on Chrome, Edge &amp; mobile browsers</span>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/common.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/jobs.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Details | JobPortal</title>
+  <meta name="description" content="Full job description with requirements, skills and an Apply Now pop-up.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%237c3aed'/><text x='50' y='70' font-size='56' fill='white' text-anchor='middle' font-family='Arial' font-weight='bold'>J</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <svg class="brand-icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#7c3aed" d="M10 2h4a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3V4a2 2 0 0 1 2-2zm4 4V4h-4v2h4z"/></svg>
+        Job<span>Portal</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Main menu">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="jobs.html">Jobs <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="jobs.html">All Jobs</a></li>
+              <li><a href="job-details.html?id=1">Job Details</a></li>
+              <li><a href="jobs.html">Saved Jobs (<span class="saved-count">0</span>)</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="companies.html">Companies <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="companies.html">All Companies</a></li>
+              <li><a href="companies.html#partners">Top Hiring Partners</a></li>
+            </ul>
+          </li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li class="has-dropdown">
+            <a href="login.html">Login / Register <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="login.html">Login / Register</a></li>
+              <li><a href="post-job.html">Post a Job</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Job Details</h1>
+        <div class="breadcrumb"><a href="index.html">Home</a> / <a href="jobs.html">Jobs</a> / Details</div>
+
+      <p>Full description of the vacancy with an Apply link — open the Apply Now pop-up to submit your resume.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" id="jobDetail">
+      <!-- rendered by jobs.js using ?id= query parameter -->
+    </div>
+  </section>
+
+  <!-- ===== Apply Now pop-up ===== -->
+  <div class="modal" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyJobTitle">
+    <div class="modal-box">
+      <button class="modal-close apply-close" type="button" aria-label="Close pop-up">×</button>
+      <h2 id="applyJobTitle">Apply for this job</h2>
+      <p class="muted">Fill the form and upload your resume (PDF or DOC, max 2 MB).</p>
+      <form id="applyForm" novalidate>
+        <div class="form-note" role="status"></div>
+        <div class="form-group">
+          <label for="applyName">Full name <span class="req">*</span></label>
+          <input type="text" id="applyName" name="applyName" placeholder="Your full name" required>
+          <span class="field-error"></span>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="applyEmail">Email <span class="req">*</span></label>
+            <input type="email" id="applyEmail" name="applyEmail" placeholder="name@site.com" required>
+            <span class="field-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="applyPhone">Phone</label>
+            <input type="tel" id="applyPhone" name="applyPhone" placeholder="+91 9XXXXXXXXX">
+            <span class="field-error"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="applyResume">Resume <span class="req">*</span></label>
+          <input type="file" id="applyResume" name="applyResume" accept=".pdf,.doc,.docx">
+          <span class="hint">Only PDF or DOC file, up to 2 MB.</span>
+          <span class="field-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="applyNote">Why should we hire you? (optional)</label>
+          <textarea id="applyNote" name="applyNote" placeholder="A short note about your skills…"></textarea>
+        </div>
+        <button class="btn btn-block" type="submit">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- ===== Footer ===== -->
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html">
+            <svg class="brand-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#7c3aed" d="M10 2h4a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3V4a2 2 0 0 1 2-2zm4 4V4h-4v2h4z"/></svg>
+            Job<span>Portal</span>
+          </a>
+          <p>A clean, lightweight portal that simplifies job search and recruitment for students, fresh graduates and small employers.</p>
+          <span class="sdg-badge">SDG 8 · Decent Work</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="companies.html">Companies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Users</h4>
+          <ul>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="login.html">Login / Register</a></li>
+            <li><a href="post-job.html">Post a Job</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>NIET Campus, Greater Noida, UP</li>
+            <li><a href="mailto:help@jobportal.in">help@jobportal.in</a></li>
+            <li><a href="tel:+919000012345">+91 90000 12345</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> JobPortal · Web Designing (DCSE0152) Capstone · Team B12</span>
+        <span>Tested on Chrome, Edge &amp; mobile browsers</span>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/common.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/jobs.js" defer></script>
+  <script src="js/validation.js" defer></script>
+
+</body>
+</html>

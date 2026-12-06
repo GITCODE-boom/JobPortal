@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Companies | JobPortal — Employers on the Portal</title>
+  <meta name="description" content="Companies registered on the JobPortal — employers hiring students, fresh graduates and experienced candidates.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%237c3aed'/><text x='50' y='70' font-size='56' fill='white' text-anchor='middle' font-family='Arial' font-weight='bold'>J</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <svg class="brand-icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#7c3aed" d="M10 2h4a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3V4a2 2 0 0 1 2-2zm4 4V4h-4v2h4z"/></svg>
+        Job<span>Portal</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Main menu">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="jobs.html">Jobs <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="jobs.html">All Jobs</a></li>
+              <li><a href="job-details.html?id=1">Job Details</a></li>
+              <li><a href="jobs.html">Saved Jobs (<span class="saved-count">0</span>)</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="companies.html">Companies <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="companies.html">All Companies</a></li>
+              <li><a href="companies.html#partners">Top Hiring Partners</a></li>
+            </ul>
+          </li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li class="has-dropdown">
+            <a href="login.html">Login / Register <span class="caret">▼</span></a>
+            <ul class="dropdown">
+              <li><a href="login.html">Login / Register</a></li>
+              <li><a href="post-job.html">Post a Job</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Companies</h1>
+        <div class="breadcrumb"><a href="index.html">Home</a> / Companies</div>
+
+      <p>Employers registered on the portal. Every company below has live vacancies you can apply to.</p>
+    </div>
+  </section>
+
+  <section class="section" id="partners">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Hiring partners</span>
+        <h2>Employers on JobPortal</h2>
+        <p>Small and local employers who publish their openings here instead of scattering them across many sites.</p>
+      </div>
+      <div class="grid grid-3">
+      <div class="card company-card" id="partners">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">N</div>
+          <div>
+            <h3 style="margin:0;">NovaTech Solutions</h3>
+            <span class="industry">IT Services</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Noida, UP</p>
+        <p>Frontend and full-stack web development for education and retail clients.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">A</div>
+          <div>
+            <h3 style="margin:0;">Analytics Edge</h3>
+            <span class="industry">Data & Analytics</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Remote</p>
+        <p>Business intelligence dashboards, SQL reporting and data storytelling.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">P</div>
+          <div>
+            <h3 style="margin:0;">PixelWave Studio</h3>
+            <span class="industry">Design Studio</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Bengaluru, KA</p>
+        <p>UI/UX design for startups — wireframes, prototypes and design systems.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">O</div>
+          <div>
+            <h3 style="margin:0;">Orbit Commerce Pvt. Ltd.</h3>
+            <span class="industry">E-Commerce</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Hyderabad, TS</p>
+        <p>A fast-growing online marketplace shipping across India.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">B</div>
+          <div>
+            <h3 style="margin:0;">BrightReach Media</h3>
+            <span class="industry">Digital Marketing</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Greater Noida, UP</p>
+        <p>Social media, SEO and paid campaigns for local businesses.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">S</div>
+          <div>
+            <h3 style="margin:0;">SoftSpark Labs</h3>
+            <span class="industry">SaaS Products</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Remote</p>
+        <p>Automation tools and internal platforms for growing teams.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">E</div>
+          <div>
+            <h3 style="margin:0;">EduHire Foundation</h3>
+            <span class="industry">Education & Placement</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Delhi NCR</p>
+        <p>Connects colleges with recruiters and runs campus placement drives.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">F</div>
+          <div>
+            <h3 style="margin:0;">FinTrust Microfinance</h3>
+            <span class="industry">Fintech</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Pune, MH</p>
+        <p>Digital financial-inclusion tools used by thousands of rural customers.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">S</div>
+          <div>
+            <h3 style="margin:0;">StoryLoom Agency</h3>
+            <span class="industry">Content & Creative</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Remote</p>
+        <p>Blogs, website copy and social content for lifestyle brands.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      <div class="card company-card">
+        <div class="job-top" style="display:flex;gap:0.85rem;align-items:center;">
+          <div class="job-logo">C</div>
+          <div>
+            <h3 style="margin:0;">CareFirst BPO</h3>
+            <span class="industry">Customer Support</span>
+          </div>
+        </div>
+        <p class="muted" style="margin:0.4rem 0 0;">📍 Noida, UP</p>
+        <p>Chat and email support for direct-to-consumer brands.</p>
+        <div class="job-foot">
+          <span class="salary">1 open job</span>
+          <a class="btn btn-sm btn-soft" href="jobs.html">View Jobs →</a>
+        </div>
+      </div>
+      </div>
+      <p class="text-center mt-2">Want your company here? <a class="btn" href="post-job.html">Post a Job</a></p>
+    </div>
+  </section>
+
+
+  <!-- ===== Footer ===== -->
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html">
+            <svg class="brand-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#7c3aed" d="M10 2h4a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3V4a2 2 0 0 1 2-2zm4 4V4h-4v2h4z"/></svg>
+            Job<span>Portal</span>
+          </a>
+          <p>A clean, lightweight portal that simplifies job search and recruitment for students, fresh graduates and small employers.</p>
+          <span class="sdg-badge">SDG 8 · Decent Work</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="companies.html">Companies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Users</h4>
+          <ul>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="login.html">Login / Register</a></li>
+            <li><a href="post-job.html">Post a Job</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>NIET Campus, Greater Noida, UP</li>
+            <li><a href="mailto:help@jobportal.in">help@jobportal.in</a></li>
+            <li><a href="tel:+919000012345">+91 90000 12345</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> JobPortal · Web Designing (DCSE0152) Capstone · Team B12</span>
+        <span>Tested on Chrome, Edge &amp; mobile browsers</span>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/common.js" defer></script>
+  <script src="js/menu.js" defer></script>
+
+</body>
+</html>
